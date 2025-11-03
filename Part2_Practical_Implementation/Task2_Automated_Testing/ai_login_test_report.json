@@ -1,0 +1,131 @@
+{
+  "timestamp": "2025-11-03T15:36:29.437840",
+  "test_suite_results": {
+    "total_tests": 5,
+    "passed": 4,
+    "failed": 1,
+    "errors": 0,
+    "test_results": [
+      {
+        "test_name": "login_test_success_1762176953",
+        "url": "file:///C:/Users/OnePower/PLP_ASSIGNMENTS/AI SE week 4/Part2_Practical_Implementation/Task2_Automated_Testing/demo_login_page.html",
+        "username": "admin",
+        "expected_result": "success",
+        "actual_result": "success",
+        "success": true,
+        "duration": 6.977935314178467,
+        "screenshots": [
+          "screenshots\\login_test_success_1762176953_initial_20251103_153555.png",
+          "screenshots\\login_test_success_1762176953_before_submit_20251103_153556.png",
+          "screenshots\\login_test_success_1762176953_after_submit_20251103_153600.png"
+        ],
+        "errors": [],
+        "element_detection": {
+          "username_field": true,
+          "password_field": true,
+          "login_button": true
+        },
+        "scenario_name": "Valid Credentials"
+      },
+      {
+        "test_name": "login_test_failure_1762176960",
+        "url": "file:///C:/Users/OnePower/PLP_ASSIGNMENTS/AI SE week 4/Part2_Practical_Implementation/Task2_Automated_Testing/demo_login_page.html",
+        "username": "wronguser",
+        "expected_result": "failure",
+        "actual_result": "failure",
+        "success": true,
+        "duration": 7.353280067443848,
+        "screenshots": [
+          "screenshots\\login_test_failure_1762176960_initial_20251103_153602.png",
+          "screenshots\\login_test_failure_1762176960_before_submit_20251103_153603.png",
+          "screenshots\\login_test_failure_1762176960_after_submit_20251103_153607.png"
+        ],
+        "errors": [],
+        "element_detection": {
+          "username_field": true,
+          "password_field": true,
+          "login_button": true
+        },
+        "scenario_name": "Invalid Username"
+      },
+      {
+        "test_name": "login_test_failure_1762176967",
+        "url": "file:///C:/Users/OnePower/PLP_ASSIGNMENTS/AI SE week 4/Part2_Practical_Implementation/Task2_Automated_Testing/demo_login_page.html",
+        "username": "admin",
+        "expected_result": "failure",
+        "actual_result": "failure",
+        "success": true,
+        "duration": 7.109326601028442,
+        "screenshots": [
+          "screenshots\\login_test_failure_1762176967_initial_20251103_153609.png",
+          "screenshots\\login_test_failure_1762176967_before_submit_20251103_153610.png",
+          "screenshots\\login_test_failure_1762176967_after_submit_20251103_153614.png"
+        ],
+        "errors": [],
+        "element_detection": {
+          "username_field": true,
+          "password_field": true,
+          "login_button": true
+        },
+        "scenario_name": "Invalid Password"
+      },
+      {
+        "test_name": "login_test_failure_1762176975",
+        "url": "file:///C:/Users/OnePower/PLP_ASSIGNMENTS/AI SE week 4/Part2_Practical_Implementation/Task2_Automated_Testing/demo_login_page.html",
+        "username": "",
+        "expected_result": "failure",
+        "actual_result": "success",
+        "success": false,
+        "duration": 7.221592426300049,
+        "screenshots": [
+          "screenshots\\login_test_failure_1762176975_initial_20251103_153617.png",
+          "screenshots\\login_test_failure_1762176975_before_submit_20251103_153617.png",
+          "screenshots\\login_test_failure_1762176975_after_submit_20251103_153621.png"
+        ],
+        "errors": [],
+        "element_detection": {
+          "username_field": true,
+          "password_field": true,
+          "login_button": true
+        },
+        "scenario_name": "Empty Credentials"
+      },
+      {
+        "test_name": "login_test_failure_1762176982",
+        "url": "file:///C:/Users/OnePower/PLP_ASSIGNMENTS/AI SE week 4/Part2_Practical_Implementation/Task2_Automated_Testing/demo_login_page.html",
+        "username": "admin' OR '1'='1",
+        "expected_result": "failure",
+        "actual_result": "failure",
+        "success": true,
+        "duration": 7.1412107944488525,
+        "screenshots": [
+          "screenshots\\login_test_failure_1762176982_initial_20251103_153624.png",
+          "screenshots\\login_test_failure_1762176982_before_submit_20251103_153625.png",
+          "screenshots\\login_test_failure_1762176982_after_submit_20251103_153628.png"
+        ],
+        "errors": [],
+        "element_detection": {
+          "username_field": true,
+          "password_field": true,
+          "login_button": true
+        },
+        "scenario_name": "SQL Injection Attempt"
+      }
+    ],
+    "summary": {
+      "success_rate": 80.0,
+      "element_detection_rate": 100.0,
+      "common_issues": []
+    },
+    "ai_insights": {
+      "patterns_detected": [],
+      "recommendations": [],
+      "risk_assessment": "low"
+    }
+  },
+  "environment": {
+    "browser": "Chrome",
+    "headless": false,
+    "selenium_version": "4.0+"
+  }
+}

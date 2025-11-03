@@ -1,0 +1,134 @@
+{
+  "timestamp": "2025-11-03T15:37:28.889793",
+  "test_suite_results": {
+    "total_tests": 5,
+    "passed": 1,
+    "failed": 0,
+    "errors": 4,
+    "test_results": [
+      {
+        "test_name": "login_test_success_1762177037",
+        "url": "file:///C:/Users/OnePower/PLP_ASSIGNMENTS/AI SE week 4/demo_login_page.html",
+        "username": "admin",
+        "expected_result": "success",
+        "actual_result": "success",
+        "success": true,
+        "duration": 5.992577314376831,
+        "screenshots": [
+          "screenshots\\login_test_success_1762177037_initial_20251103_153719.png",
+          "screenshots\\login_test_success_1762177037_before_submit_20251103_153719.png",
+          "screenshots\\login_test_success_1762177037_after_submit_20251103_153723.png"
+        ],
+        "errors": [],
+        "element_detection": {
+          "username_field": true,
+          "password_field": true,
+          "login_button": true
+        },
+        "scenario_name": "Valid Credentials"
+      },
+      {
+        "test_name": "login_test_failure_1762177043",
+        "url": "file:///C:/Users/OnePower/PLP_ASSIGNMENTS/AI SE week 4/demo_login_page.html",
+        "username": "wronguser",
+        "expected_result": "failure",
+        "actual_result": "error",
+        "success": false,
+        "duration": 5.6666295528411865,
+        "screenshots": [
+          "screenshots\\login_test_failure_1762177043_initial_20251103_153725.png",
+          "screenshots\\login_test_failure_1762177043_before_submit_20251103_153725.png"
+        ],
+        "errors": [
+          "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tGetHandleVerifier [0x0x8cfe43+66515]\n\tGetHandleVerifier [0x0x8cfe84+66580]\n\t(No symbol) [0x0x6bda6b]\n\t(No symbol) [0x0x6fb5ab]\n\t(No symbol) [0x0x72b086]\n\t(No symbol) [0x0x72667c]\n\t(No symbol) [0x0x725bf3]\n\t(No symbol) [0x0x68e72d]\n\t(No symbol) [0x0x68ecae]\n\t(No symbol) [0x0x68f14d]\n\tGetHandleVerifier [0x0xb27353+2521315]\n\tGetHandleVerifier [0x0xb222d3+2500707]\n\tGetHandleVerifier [0x0x8f7c94+229924]\n\tGetHandleVerifier [0x0x8e81f8+165768]\n\tGetHandleVerifier [0x0x8eecad+193085]\n\t(No symbol) [0x0x68e3e3]\n\t(No symbol) [0x0x68db60]\n\tGetHandleVerifier [0x0xc6c20f+3852191]\n\tBaseThreadInitThunk [0x0x760efcc9+25]\n\tRtlGetAppContainerNamedObjectPath [0x0x77ce82ae+286]\n\tRtlGetAppContainerNamedObjectPath [0x0x77ce827e+238]\n"
+        ],
+        "element_detection": {
+          "username_field": true,
+          "password_field": true,
+          "login_button": true
+        },
+        "scenario_name": "Invalid Username"
+      },
+      {
+        "test_name": "login_test_failure_1762177048",
+        "url": "file:///C:/Users/OnePower/PLP_ASSIGNMENTS/AI SE week 4/demo_login_page.html",
+        "username": "admin",
+        "expected_result": "failure",
+        "actual_result": "error",
+        "success": false,
+        "duration": 0.003395557403564453,
+        "screenshots": [],
+        "errors": [
+          "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tGetHandleVerifier [0x0x8cfe43+66515]\n\tGetHandleVerifier [0x0x8cfe84+66580]\n\t(No symbol) [0x0x6bda6b]\n\t(No symbol) [0x0x6fb5ab]\n\t(No symbol) [0x0x72b086]\n\t(No symbol) [0x0x72667c]\n\t(No symbol) [0x0x725bf3]\n\t(No symbol) [0x0x68e72d]\n\t(No symbol) [0x0x68ecae]\n\t(No symbol) [0x0x68f14d]\n\tGetHandleVerifier [0x0xb27353+2521315]\n\tGetHandleVerifier [0x0xb222d3+2500707]\n\tGetHandleVerifier [0x0x8f7c94+229924]\n\tGetHandleVerifier [0x0x8e81f8+165768]\n\tGetHandleVerifier [0x0x8eecad+193085]\n\t(No symbol) [0x0x68e3e3]\n\t(No symbol) [0x0x68db60]\n\tGetHandleVerifier [0x0xc6c20f+3852191]\n\tBaseThreadInitThunk [0x0x760efcc9+25]\n\tRtlGetAppContainerNamedObjectPath [0x0x77ce82ae+286]\n\tRtlGetAppContainerNamedObjectPath [0x0x77ce827e+238]\n"
+        ],
+        "element_detection": {
+          "username_field": false,
+          "password_field": false,
+          "login_button": false
+        },
+        "scenario_name": "Invalid Password"
+      },
+      {
+        "test_name": "login_test_failure_1762177048",
+        "url": "file:///C:/Users/OnePower/PLP_ASSIGNMENTS/AI SE week 4/demo_login_page.html",
+        "username": "",
+        "expected_result": "failure",
+        "actual_result": "error",
+        "success": false,
+        "duration": 0.003494739532470703,
+        "screenshots": [],
+        "errors": [
+          "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tGetHandleVerifier [0x0x8cfe43+66515]\n\tGetHandleVerifier [0x0x8cfe84+66580]\n\t(No symbol) [0x0x6bda6b]\n\t(No symbol) [0x0x6fb5ab]\n\t(No symbol) [0x0x72b086]\n\t(No symbol) [0x0x72667c]\n\t(No symbol) [0x0x725bf3]\n\t(No symbol) [0x0x68e72d]\n\t(No symbol) [0x0x68ecae]\n\t(No symbol) [0x0x68f14d]\n\tGetHandleVerifier [0x0xb27353+2521315]\n\tGetHandleVerifier [0x0xb222d3+2500707]\n\tGetHandleVerifier [0x0x8f7c94+229924]\n\tGetHandleVerifier [0x0x8e81f8+165768]\n\tGetHandleVerifier [0x0x8eecad+193085]\n\t(No symbol) [0x0x68e3e3]\n\t(No symbol) [0x0x68db60]\n\tGetHandleVerifier [0x0xc6c20f+3852191]\n\tBaseThreadInitThunk [0x0x760efcc9+25]\n\tRtlGetAppContainerNamedObjectPath [0x0x77ce82ae+286]\n\tRtlGetAppContainerNamedObjectPath [0x0x77ce827e+238]\n"
+        ],
+        "element_detection": {
+          "username_field": false,
+          "password_field": false,
+          "login_button": false
+        },
+        "scenario_name": "Empty Credentials"
+      },
+      {
+        "test_name": "login_test_failure_1762177048",
+        "url": "file:///C:/Users/OnePower/PLP_ASSIGNMENTS/AI SE week 4/demo_login_page.html",
+        "username": "admin' OR '1'='1",
+        "expected_result": "failure",
+        "actual_result": "error",
+        "success": false,
+        "duration": 0.0042994022369384766,
+        "screenshots": [],
+        "errors": [
+          "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tGetHandleVerifier [0x0x8cfe43+66515]\n\tGetHandleVerifier [0x0x8cfe84+66580]\n\t(No symbol) [0x0x6bda6b]\n\t(No symbol) [0x0x6fb5ab]\n\t(No symbol) [0x0x72b086]\n\t(No symbol) [0x0x72667c]\n\t(No symbol) [0x0x725bf3]\n\t(No symbol) [0x0x68e72d]\n\t(No symbol) [0x0x68ecae]\n\t(No symbol) [0x0x68f14d]\n\tGetHandleVerifier [0x0xb27353+2521315]\n\tGetHandleVerifier [0x0xb222d3+2500707]\n\tGetHandleVerifier [0x0x8f7c94+229924]\n\tGetHandleVerifier [0x0x8e81f8+165768]\n\tGetHandleVerifier [0x0x8eecad+193085]\n\t(No symbol) [0x0x68e3e3]\n\t(No symbol) [0x0x68db60]\n\tGetHandleVerifier [0x0xc6c20f+3852191]\n\tBaseThreadInitThunk [0x0x760efcc9+25]\n\tRtlGetAppContainerNamedObjectPath [0x0x77ce82ae+286]\n\tRtlGetAppContainerNamedObjectPath [0x0x77ce827e+238]\n"
+        ],
+        "element_detection": {
+          "username_field": false,
+          "password_field": false,
+          "login_button": false
+        },
+        "scenario_name": "SQL Injection Attempt"
+      }
+    ],
+    "summary": {
+      "success_rate": 20.0,
+      "element_detection_rate": 40.0,
+      "common_issues": [
+        "Username field detection failed in 3 tests",
+        "Password field detection failed in 3 tests",
+        "Login button detection failed in 3 tests"
+      ]
+    },
+    "ai_insights": {
+      "patterns_detected": [
+        "Element detection issues in 3 tests"
+      ],
+      "recommendations": [
+        "Consider updating element selectors or page structure"
+      ],
+      "risk_assessment": "low"
+    }
+  },
+  "environment": {
+    "browser": "Chrome",
+    "headless": false,
+    "selenium_version": "4.0+"
+  }
+}

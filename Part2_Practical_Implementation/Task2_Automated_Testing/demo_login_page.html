@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Login Page - AI Software Engineering</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .login-container {
+            background: rgba(255, 255, 255, 0.95);
+            max-width: 400px;
+            width: 100%;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            backdrop-filter: blur(10px);
+        }
+        
+        .login-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .login-header h2 {
+            color: #333;
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .login-header p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        input[type="text"], input[type="password"] {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        
+        input[type="text"]:focus, input[type="password"]:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+        
+        .login-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 0.75rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.3s;
+        }
+        
+        .login-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .login-button:active {
+            transform: translateY(0);
+        }
+        
+        .login-button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .message {
+            margin-top: 1rem;
+            padding: 0.75rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            display: none;
+            text-align: center;
+        }
+        
+        .error-message {
+            background: #fee;
+            color: #c33;
+            border: 1px solid #fcc;
+        }
+        
+        .success-message {
+            background: #efe;
+            color: #363;
+            border: 1px solid #cfc;
+        }
+        
+        .loading-message {
+            background: #e3f2fd;
+            color: #1976d2;
+            border: 1px solid #bbdefb;
+        }
+        
+        .credentials-hint {
+            background: rgba(102, 126, 234, 0.1);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1.5rem;
+            font-size: 0.85rem;
+            color: #333;
+        }
+        
+        .credentials-hint h4 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+        
+        .loading-spinner {
+            display: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #f3f3f3;
+            border-top: 2px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .footer-info {
+            text-align: center;
+            margin-top: 2rem;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.8rem;
+        }
+        
+        @media (max-width: 480px) {
+            .login-container {
+                margin: 1rem;
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-header">
+            <h2>🤖 AI Software Engineering</h2>
+            <p>Demo Login System</p>
+        </div>
+        
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+            </div>
+            
+            <button type="submit" class="login-button" id="loginBtn">
+                <span id="loginText">Login</span>
+                <div class="loading-spinner" id="loadingSpinner"></div>
+            </button>
+            
+            <div id="message" class="message"></div>
+        </form>
+        
+        <div class="credentials-hint">
+            <h4>📝 Test Credentials:</h4>
+            <strong>Valid Login:</strong><br>
+            Username: <code>admin</code><br>
+            Password: <code>password123</code><br><br>
+            
+            <strong>Test Invalid:</strong><br>
+            Use any other combination to test error handling
+        </div>
+    </div>
+    
+    <div class="footer-info">
+        🎓 PLP Academy - AI Software Engineering Assignment<br>
+        Week 4: Building Intelligent Software Solutions
+    </div>
+    
+    <script>
+        const loginForm = document.getElementById('loginForm');
+        const usernameInput = document.getElementById('username');
+        const passwordInput = document.getElementById('password');
+        const loginBtn = document.getElementById('loginBtn');
+        const loginText = document.getElementById('loginText');
+        const loadingSpinner = document.getElementById('loadingSpinner');
+        const messageDiv = document.getElementById('message');
+        
+        // Valid credentials (in real app, this would be server-side)
+        const validCredentials = {
+            'admin': 'password123',
+            'user': 'demo123',
+            'test': 'test123'
+        };
+        
+        function showMessage(text, type = 'error') {
+            messageDiv.textContent = text;
+            messageDiv.className = `message ${type}-message`;
+            messageDiv.style.display = 'block';
+            
+            // Auto-hide after 5 seconds
+            setTimeout(() => {
+                messageDiv.style.display = 'none';
+            }, 5000);
+        }
+        
+        function setLoading(loading) {
+            if (loading) {
+                loginBtn.disabled = true;
+                loginText.style.display = 'none';
+                loadingSpinner.style.display = 'block';
+            } else {
+                loginBtn.disabled = false;
+                loginText.style.display = 'block';
+                loadingSpinner.style.display = 'none';
+            }
+        }
+        
+        function validateCredentials(username, password) {
+            // Simple validation (in real app, this would be server-side)
+            return validCredentials[username] === password;
+        }
+        
+        function redirectToDashboard(username) {
+            // Store user info for dashboard
+            localStorage.setItem('currentUser', username);
+            localStorage.setItem('loginTime', new Date().toISOString());
+            
+            // Redirect to dashboard
+            const dashboardUrl = 'dashboard.html?user=' + encodeURIComponent(username);
+            window.location.href = dashboardUrl;
+        }
+        
+        // Form submission handler
+        loginForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const username = usernameInput.value.trim();
+            const password = passwordInput.value;
+            
+            // Hide previous messages
+            messageDiv.style.display = 'none';
+            
+            // Basic validation
+            if (!username || !password) {
+                showMessage('⚠️ Please fill in all fields!', 'error');
+                return;
+            }
+            
+            // Show loading state
+            setLoading(true);
+            
+            // Simulate authentication delay (real app would make API call)
+            setTimeout(() => {
+                if (validateCredentials(username, password)) {
+                    showMessage('✅ Login successful! Redirecting...', 'success');
+                    
+                    // Add success attributes for automated testing
+                    document.body.setAttribute('data-login-status', 'success');
+                    document.body.setAttribute('data-user', username);
+                    document.body.classList.add('login-success');
+                    
+                    // Redirect after short delay
+                    setTimeout(() => {
+                        redirectToDashboard(username);
+                    }, 1500);
+                    
+                } else {
+                    setLoading(false);
+                    showMessage('❌ Invalid username or password!', 'error');
+                    
+                    // Add failure attributes for automated testing
+                    document.body.setAttribute('data-login-status', 'failure');
+                    document.body.classList.add('login-failure');
+                    document.body.classList.remove('login-success');
+                    
+                    // Add error indicator to page content
+                    document.title = 'Login Failed - Demo Login Page';
+                    
+                    // Clear password field
+                    passwordInput.value = '';
+                    passwordInput.focus();
+                }
+            }, 1000); // Simulate network delay
+        });
+        
+        // Auto-focus username field
+        usernameInput.focus();
+        
+        // Add enter key handling
+        [usernameInput, passwordInput].forEach(input => {
+            input.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    loginForm.dispatchEvent(new Event('submit'));
+                }
+            });
+        });
+        
+        // Add security indicators for automated testing
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add test-friendly attributes
+            document.body.setAttribute('data-page-type', 'login');
+            document.body.setAttribute('data-framework', 'ai-enhanced');
+            
+            console.log('Login page loaded - Ready for testing');
+        });
+        
+        // Security: Clear sensitive data on page unload
+        window.addEventListener('beforeunload', function() {
+            passwordInput.value = '';
+        });
+    </script>
+</body>
+</html>
